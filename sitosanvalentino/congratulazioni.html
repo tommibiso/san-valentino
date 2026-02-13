@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Congratulazioni!</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #ff758c, #ff7eb3);
+        font-family: Arial, sans-serif;
+        text-align: center;
+        color: white;
+    }
+
+    h1 {
+        font-size: 3em;
+        margin-bottom: 20px;
+        animation: pop 1s ease infinite alternate;
+    }
+
+    .photo-container {
+        width: 300px;
+        height: 300px;
+        background-color: rgba(255,255,255,0.3);
+        border-radius: 15px;
+        margin-bottom: 30px;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .photo-container img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    @keyframes pop {
+        from { transform: scale(1); }
+        to { transform: scale(1.1); }
+    }
+</style>
+</head>
+
+<body>
+
+<h1>🎉 Congratulazioni! 🎉<br>Hai detto SÌ! ❤️</h1>
+
+<div class="photo-container">
+    <!-- Inserisci qui la tua foto -->
+    <img src="immagini/foto1.jpeg" alt="La nostra foto">
+</div>
+
+</body>
+</html>
+
